@@ -1,0 +1,14 @@
+centrefreq=435000
+freqspan=500000
+points=50
+normlevel=-10
+normlabel=0
+title=KeyLimePi VNA Display
+sensor=ad8318-k
+source=lime
+limegain=76
+limerxgain=25
+plutopwr=30
+plutorxgain=30
+mode=gain
+
